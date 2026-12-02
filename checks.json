@@ -1,0 +1,45 @@
+{
+  "checks": [
+    {
+      "name": "authorship",
+      "result": "PASS",
+      "detail": "1690 lines, main.ts sha bcab9d80 != starter a49a31dd"
+    },
+    {
+      "name": "dossier",
+      "result": "PASS",
+      "detail": "948852 B sha ee35c954 byte-identical x2, mode 0644, 4 images, shas match: True"
+    },
+    {
+      "name": "game_files",
+      "result": "PASS",
+      "detail": "14 entries, 56776 B"
+    },
+    {
+      "name": "hud",
+      "result": "PASS",
+      "detail": "all 8 strings present"
+    },
+    {
+      "name": "no_network",
+      "result": "PASS",
+      "detail": "0 external refs"
+    },
+    {
+      "name": "references",
+      "result": "PASS",
+      "detail": "27 relative + 0 node: builtins, 0 bare packages"
+    },
+    {
+      "name": "screenshots",
+      "result": "PASS",
+      "detail": "4/4: 1-cover.jpg 249912 B (1280, 720); 2-decision.jpg 85660 B (1280, 720); 3-gameover.jpg 79025 B (1280, 720); 4-moment.jpg 252047 B (1280, 720)"
+    },
+    {
+      "name": "sim",
+      "result": "PASS",
+      "detail": "SIM 120/120 assertions passed"
+    }
+  ],
+  "summary": "8/8 PASS"
+}
